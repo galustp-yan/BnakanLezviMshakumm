@@ -1,0 +1,4 @@
+numpy>=1.23
+nltk>=3.8
+glove-python-binary
+

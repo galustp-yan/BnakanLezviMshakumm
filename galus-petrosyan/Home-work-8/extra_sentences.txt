@@ -1,0 +1,3 @@
+# Paste the exact manually added test sentences from Groups 1–6 of your previous assignment below.
+# Use one sentence per line. Do not include the # comment lines as training data.
+
